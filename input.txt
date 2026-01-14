@@ -1,0 +1,63 @@
+25mcmi14
+arjun
+aos 24 45
+algo 33 45
+krr 23 43
+psm 28 38
+pr 23 32
+
+25mcmi26
+ajay
+aos 32 76
+algo 32 43
+krr 21 32
+psm 22 24
+aga 32 33
+
+25mcmi15
+aswin
+aos 12 32
+algo 32 33
+krr 31 43
+psm 21 22
+pr 34 12
+
+25mcmi16
+aarya
+aos 33 54
+algo 38 56
+krr 35 57
+psm 34 54
+pds 38 58
+
+25mcmi26
+aajay
+aos 32 43
+algo 32 43
+krr 21 32
+psm 22 24
+aga 32 33
+
+25mcmi11
+adi@
+aos 32 54
+algo 32 43
+krr 21 32
+psm 22 24
+aga 32 33
+
+25mcmi05
+aswin
+aos 14 32
+algo 32 13
+krr 31 49
+psm 21 26
+pr 34 12
+
+25mcmi15
+asha
+aos 12 32
+algo 32 33
+krr 31 43
+psm 21 22
+pr 34 12
